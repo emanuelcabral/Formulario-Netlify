@@ -11,4 +11,3 @@ Podés desplegar este proyecto fácilmente en Netlify y comenzar a recibir enví
 - HTML5
 - CSS3 (opcional según el repo)
 - Netlify Forms
-
